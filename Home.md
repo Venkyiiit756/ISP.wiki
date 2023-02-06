@@ -1,0 +1,3 @@
+Welcome to the ISP wiki!
+
+The fork() function is used in Unix and Unix-like operating systems to create a new process. The new process, called the child process, is a copy of the parent process (the process that called fork()). The child process can then continue to execute a different set of instructions than the parent process, allowing for parallel processing. fork() returns the child process's ID to the parent process and 0 to the child process, allowing them to determine their respective roles and act accordingly.
